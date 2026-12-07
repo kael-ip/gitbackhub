@@ -5,6 +5,7 @@
 
 A script to backup / mirror GitHub repositories.
 
+
 ## Config
 
 Get yourself a [personal access token](https://github.com/settings/tokens) on GitHub that has the `repo` scope.
